@@ -1,18 +1,5 @@
 # CS 6173: Memory Allocator Using a Doubly Linked Free List
 
-| | |
-|---|---|
-| Course | Advanced Data Structure Laboratory |
-| Assignment | Lab Assignment V / Q21 |
-| Institute | National Institute of Technology Rourkela |
-| Department | Computer Science and Engineering |
-| Course Instructor | Prof. Bibhudatta Sahoo |
-| Submitted by | Gosavi Omgiri Sudam |
-| Roll Number | 226CS1021 |
-| Branch | Computer Science |
-| Semester | Autumn 2026 |
-| Submission Date | October 29, 2026 |
-
 ## Problem Statement
 
 Dynamic memory allocation can waste memory through internal fragmentation,
